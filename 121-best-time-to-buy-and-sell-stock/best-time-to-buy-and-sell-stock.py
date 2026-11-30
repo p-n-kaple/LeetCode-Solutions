@@ -6,7 +6,6 @@ class Solution:
           attacha_nafa=prices[i]-vikat
           if attacha_nafa>nafa:
              nafa = attacha_nafa
-          if prices[i]<vikat:
-             vikat = prices[i]
+          vikat = min(vikat,prices[i])      
       return nafa
         
